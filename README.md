@@ -1,7 +1,5 @@
 # Non-Gaussian PBH abundance: threshold statistics vs peaks theory
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23624506.svg)](https://doi.org/10.5281/zenodo.23624506)
-
 A research project (October 2026) and its code, `ngpbh`. The question: does the gap between
 threshold statistics and peaks theory, once local non-Gaussianity (NG) is included for broad
 spectra, change how strongly PBH overproduction disfavours a scalar-induced GW explanation of the
@@ -9,6 +7,12 @@ PTA signal?
 
 **Status:** finished. The write-up was not submitted for publication. This repository and its
 Zenodo archive are the record of the project.
+
+**Start here:** [`documentation/ngphb_doc.pdf`](documentation/ngphb_doc.pdf)
+explains the whole project in one document, step by step. It covers the question and the theory,
+the method and how each step was checked, the results and the limitations. For every step it
+names the module, the script and the output file, so you can follow it alongside the code and the
+results in this repository.
 
 ## Main results
 
@@ -31,26 +35,16 @@ Zenodo archive are the record of the project.
   * the f_PBH normalisation, which the expression in common use overestimates by a factor of
     3–13.
 
-The checks and limitations are in `docs/paper/ngpbh_paper.pdf`.
+The checks, the details and the limitations are in the documentation.
 
 ## Documents
 
-* `docs/paper/ngpbh_paper.tex` (and `.pdf`) — the full write-up, in JCAP format (not submitted),
-  with the BibTeX bibliography `refs.bib` from INSPIRE and vector figures in
-  `docs/paper/figures`. Build it in that directory with
-  `pdflatex ngpbh_paper && bibtex ngpbh_paper && pdflatex ngpbh_paper && pdflatex ngpbh_paper`.
-* `docs/arxiv/ngpbh_arxiv.tex` (and `.pdf`) — the same write-up in the PRIMEarxiv template. It is
-  generated from `docs/paper` by `scripts/make_arxiv_version.py`, so edit only the JCAP source.
-* `docs/note/ngpbh_note.tex` (and `.pdf`) — the first write-up (Phase 6), as archived with
-  version 0.7.0; `docs/paper` supersedes it.
-* `docs/phase0_gap_assessment.md` — the literature check of the gap (five passes, Oct–Dec 2026,
-  with INSPIRE citation scans) and corrections to the plan.
-* `docs/revised_plan.md` — the plan with those corrections folded in, and the status per phase.
-* `docs/journal_review.md` — a self-review of the write-up, and the changes it led to.
-* `docs/phase3b_derivation.tex` (and `.pdf`) — peaks of the non-Gaussian compaction function.
-* `docs/phase5_pta.md` — Phase 5: the NANOGrav 15 tension per statistic and NG template, with and
-  without the NG corrections to the SIGW spectrum.
-* `docs/conventions.md` — every formula the code implements, with sources.
+* `documentation/ngphb_doc.pdf`: **the project
+  documentation**, the place to start. Its folder has everything needed to build it: the figures
+  in `documentation/figures`, and
+  the bibliography `refers.bib` with its style `JHEP.bst`. Build it
+  in that directory with
+  `pdflatex documentation && bibtex documentation && pdflatex documentation && pdflatex documentation`.
 
 ## Package `ngpbh`
 
@@ -139,6 +133,8 @@ statistics when comparing them.
 
 ## Citing
 
-Duong Ngoc Khoa 
-Affiliation: VNU University of Science Hanoi, Hanoi, Vietnam
-ORCID 0009-0009-9409-3298
+Duong Ngoc Khoa (VNU University of Science, Hanoi, Vietnam;
+ORCID 0009-0009-9409-3298). 
+threshold and R_Gauss computations. The first archived version (tag `astro`,
+doi:[10.5281/zenodo.23624507](https://doi.org/10.5281/zenodo.23624507)) predates the threshold
+check of the note's Appendix C. See `CITATION.cff`. MIT licence (`LICENSE`).

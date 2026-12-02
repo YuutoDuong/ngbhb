@@ -135,6 +135,4 @@ statistics when comparing them.
 
 Duong Ngoc Khoa (VNU University of Science, Hanoi, Vietnam;
 ORCID 0009-0009-9409-3298). 
-threshold and R_Gauss computations. The first archived version (tag `astro`,
-doi:[10.5281/zenodo.23624507](https://doi.org/10.5281/zenodo.23624507)) predates the threshold
-check of the note's Appendix C. See `CITATION.cff`. MIT licence (`LICENSE`).
+MIT licence (`LICENSE`).
